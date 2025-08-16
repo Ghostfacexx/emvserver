@@ -1,0 +1,35 @@
+# Python virtualenv
+venv/
+ENV/
+env/
+.venv/
+
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Editor/IDE
+.vscode/
+.idea/
+*.iml
+
+# Build / distro
+build/
+dist/
+*.egg-info/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets/keys
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+
+# Files you intentionally don't want
+visa1.xml
+vx520_test_bin.bin
