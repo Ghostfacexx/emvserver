@@ -1,0 +1,1448 @@
+<?xml version="1.0" type="UTF-8"?>
+<cardpeek>
+  <version>0.8.4-win32</version>
+  <node>
+    <attr name="classname">card</attr>
+    <attr name="label">EMV</attr>
+    <node>
+      <attr name="classname">atr</attr>
+      <attr name="label">cold ATR</attr>
+      <attr name="size">12</attr>
+      <attr name="val" encoding="bytes">8:3B6800000073C84011009000</attr>
+      <node>
+        <attr name="classname">item</attr>
+        <attr name="label">Possibly identified card</attr>
+        <attr name="val">Woolworths Everyday Money prepaid Mastercard
+  Nordea Bank Norway Visa + national debet card [BankAxept]
+  VISA Classic - Nordlandsbanken (Norway)</attr>
+      </node>
+    </node>
+    <node>
+      <attr name="classname">application</attr>
+      <attr name="label">application</attr>
+      <attr name="id">#325041592E5359532E4444463031</attr>
+      <node>
+        <attr name="classname">item</attr>
+        <attr name="label">File Control Information (FCI) Template</attr>
+        <attr name="id">6F</attr>
+        <attr name="size">60</attr>
+        <node>
+          <attr name="classname">item</attr>
+          <attr name="label">Dedicated File (DF) Name</attr>
+          <attr name="id">84</attr>
+          <attr name="size">14</attr>
+          <attr name="val" encoding="bytes">8:325041592E5359532E4444463031</attr>
+          <attr name="alt">2PAY.SYS.DDF01</attr>
+        </node>
+        <node>
+          <attr name="classname">item</attr>
+          <attr name="label">FCI Proprietary Template</attr>
+          <attr name="id">A5</attr>
+          <attr name="size">42</attr>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">FCI Issuer Discretionary Data</attr>
+            <attr name="id">BF0C</attr>
+            <attr name="size">39</attr>
+            <node>
+              <attr name="classname">item</attr>
+              <attr name="label">Application Template</attr>
+              <attr name="id">61</attr>
+              <attr name="size">37</attr>
+              <node>
+                <attr name="classname">item</attr>
+                <attr name="label">Application Identifier (AID)</attr>
+                <attr name="id">4F</attr>
+                <attr name="size">7</attr>
+                <attr name="val" encoding="bytes">8:A0000000041010</attr>
+              </node>
+              <node>
+                <attr name="classname">item</attr>
+                <attr name="label">Application Label</attr>
+                <attr name="id">50</attr>
+                <attr name="size">16</attr>
+                <attr name="val" encoding="bytes">8:4465626974204D617374657263617264</attr>
+                <attr name="alt">Debit Mastercard</attr>
+              </node>
+              <node>
+                <attr name="classname">item</attr>
+                <attr name="label">Application Priority Indicator</attr>
+                <attr name="id">87</attr>
+                <attr name="size">1</attr>
+                <attr name="val" encoding="bytes">8:01</attr>
+              </node>
+              <node>
+                <attr name="classname">item</attr>
+                <attr name="label">TLV (Context-specific)</attr>
+                <attr name="id">9F0A</attr>
+                <attr name="size">4</attr>
+                <attr name="val" encoding="bytes">8:00010101</attr>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node>
+      <attr name="classname">application</attr>
+      <attr name="label">application</attr>
+      <attr name="id">#A0000000041010</attr>
+      <node>
+        <attr name="classname">header</attr>
+        <attr name="label">answer to select</attr>
+        <attr name="size">87</attr>
+        <attr name="val" encoding="bytes">8:6F558407A0000000041010A54A50104465626974204D6173746572636172649F12104465626974204D6173746572636172648701015F2D02656E9F110101BF0C169F4D020B0A9F6E07082600003030009F0A0400010101</attr>
+        <node>
+          <attr name="classname">item</attr>
+          <attr name="label">File Control Information (FCI) Template</attr>
+          <attr name="id">6F</attr>
+          <attr name="size">85</attr>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">Dedicated File (DF) Name</attr>
+            <attr name="id">84</attr>
+            <attr name="size">7</attr>
+            <attr name="val" encoding="bytes">8:A0000000041010</attr>
+            <attr name="alt">\240\000\000\000\004\020\020 (A0000000041010)</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">FCI Proprietary Template</attr>
+            <attr name="id">A5</attr>
+            <attr name="size">74</attr>
+            <node>
+              <attr name="classname">item</attr>
+              <attr name="label">Application Label</attr>
+              <attr name="id">50</attr>
+              <attr name="size">16</attr>
+              <attr name="val" encoding="bytes">8:4465626974204D617374657263617264</attr>
+              <attr name="alt">Debit Mastercard</attr>
+            </node>
+            <node>
+              <attr name="classname">item</attr>
+              <attr name="label">Application Preferred Name</attr>
+              <attr name="id">9F12</attr>
+              <attr name="size">16</attr>
+              <attr name="val" encoding="bytes">8:4465626974204D617374657263617264</attr>
+            </node>
+            <node>
+              <attr name="classname">item</attr>
+              <attr name="label">Application Priority Indicator</attr>
+              <attr name="id">87</attr>
+              <attr name="size">1</attr>
+              <attr name="val" encoding="bytes">8:01</attr>
+            </node>
+            <node>
+              <attr name="classname">item</attr>
+              <attr name="label">Language Preference</attr>
+              <attr name="id">5F2D</attr>
+              <attr name="size">2</attr>
+              <attr name="val" encoding="bytes">8:656E</attr>
+              <attr name="alt">en</attr>
+            </node>
+            <node>
+              <attr name="classname">item</attr>
+              <attr name="label">Issuer Code Table Index</attr>
+              <attr name="id">9F11</attr>
+              <attr name="size">1</attr>
+              <attr name="val" encoding="bytes">8:01</attr>
+            </node>
+            <node>
+              <attr name="classname">item</attr>
+              <attr name="label">FCI Issuer Discretionary Data</attr>
+              <attr name="id">BF0C</attr>
+              <attr name="size">22</attr>
+              <node>
+                <attr name="classname">item</attr>
+                <attr name="label">Log Entry</attr>
+                <attr name="id">9F4D</attr>
+                <attr name="size">2</attr>
+                <attr name="val" encoding="bytes">8:0B0A</attr>
+              </node>
+              <node>
+                <attr name="classname">item</attr>
+                <attr name="label">TLV (Context-specific)</attr>
+                <attr name="id">9F6E</attr>
+                <attr name="size">7</attr>
+                <attr name="val" encoding="bytes">8:08260000303000</attr>
+              </node>
+              <node>
+                <attr name="classname">item</attr>
+                <attr name="label">TLV (Context-specific)</attr>
+                <attr name="id">9F0A</attr>
+                <attr name="size">4</attr>
+                <attr name="val" encoding="bytes">8:00010101</attr>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node>
+        <attr name="classname">block</attr>
+        <attr name="label">processing_options</attr>
+        <attr name="size">12</attr>
+        <attr name="val" encoding="bytes">8:770A82021800940418010200</attr>
+        <node>
+          <attr name="classname">item</attr>
+          <attr name="label">Response Message Template Format 2</attr>
+          <attr name="id">77</attr>
+          <attr name="size">10</attr>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">Application Interchange Profile (AIP)</attr>
+            <attr name="id">82</attr>
+            <attr name="size">2</attr>
+            <attr name="val" encoding="bytes">8:1800</attr>
+            <node>
+              <attr name="classname">item</attr>
+              <attr name="label">Application Function</attr>
+              <attr name="id">1.5</attr>
+              <attr name="val">Cardholder verification is supported</attr>
+            </node>
+            <node>
+              <attr name="classname">item</attr>
+              <attr name="label">Application Function</attr>
+              <attr name="id">1.4</attr>
+              <attr name="val">Terminal risk management is to be performed</attr>
+            </node>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">Application File Locator (AFL)</attr>
+            <attr name="id">94</attr>
+            <attr name="size">4</attr>
+            <attr name="val" encoding="bytes">8:18010200</attr>
+            <node>
+              <attr name="classname">item</attr>
+              <attr name="label">Item</attr>
+              <attr name="id">1</attr>
+              <attr name="size">4</attr>
+              <attr name="val" encoding="bytes">8:18010200</attr>
+              <node>
+                <attr name="classname">item</attr>
+                <attr name="label">Short File Identifier (SFI)</attr>
+                <attr name="id">88</attr>
+                <attr name="size">1</attr>
+                <attr name="val">3</attr>
+              </node>
+              <node>
+                <attr name="classname">item</attr>
+                <attr name="label">First record</attr>
+                <attr name="size">1</attr>
+                <attr name="val">1</attr>
+              </node>
+              <node>
+                <attr name="classname">item</attr>
+                <attr name="label">Last record</attr>
+                <attr name="size">1</attr>
+                <attr name="val">2</attr>
+              </node>
+              <node>
+                <attr name="classname">item</attr>
+                <attr name="label">Number of records involved in offline data authentication</attr>
+                <attr name="size">1</attr>
+                <attr name="val">0</attr>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node>
+        <attr name="classname">block</attr>
+        <attr name="label">PIN Try Counter</attr>
+        <attr name="id">9F17</attr>
+        <attr name="size">1</attr>
+        <attr name="val" encoding="bytes">8:03</attr>
+        <attr name="alt">3</attr>
+      </node>
+      <node>
+        <attr name="classname">block</attr>
+        <attr name="label">Log Format</attr>
+        <attr name="id">9F4F</attr>
+        <attr name="size">26</attr>
+        <attr name="val" encoding="bytes">8:9F27019F02065F2A029A039F36029F5206DF3E019F21039F7C14</attr>
+        <attr name="alt">Cryptogram Information Data 9F27 [1]. Amount, Authorized 9F02 [6]. Currency code 5F2A [2]. Transaction Date 9A [3]. Application Transaction Counter (ATC) 9F36 [2]. Card Verification Results (CVR) 9F52 [6]. TLV (Private) DF3E [1]. Transaction Time 9F21 [3]. TLV (Context-specific) 9F7C [20]. </attr>
+      </node>
+      <node>
+        <attr name="classname">file</attr>
+        <attr name="label">file</attr>
+        <attr name="id">3</attr>
+        <node>
+          <attr name="classname">record</attr>
+          <attr name="label">record</attr>
+          <attr name="id">1</attr>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">Application Data File (ADF)</attr>
+            <attr name="id">70</attr>
+            <attr name="size">140</attr>
+            <node>
+              <attr name="classname">item</attr>
+              <attr name="label">Application Currency Code</attr>
+              <attr name="id">9F42</attr>
+              <attr name="size">2</attr>
+              <attr name="val" encoding="bytes">8:0826</attr>
+              <attr name="alt">Pound Sterling</attr>
+            </node>
+            <node>
+              <attr name="classname">item</attr>
+              <attr name="label">Application Effective Date</attr>
+              <attr name="id">5F25</attr>
+              <attr name="size">3</attr>
+              <attr name="val" encoding="bytes">8:241001</attr>
+              <attr name="alt">10/1/2024</attr>
+            </node>
+            <node>
+              <attr name="classname">item</attr>
+              <attr name="label">Application Expiration Date</attr>
+              <attr name="id">5F24</attr>
+              <attr name="size">3</attr>
+              <attr name="val" encoding="bytes">8:291031</attr>
+              <attr name="alt">10/31/2029</attr>
+            </node>
+            <node>
+              <attr name="classname">item</attr>
+              <attr name="label">Application PAN</attr>
+              <attr name="id">5A</attr>
+              <attr name="size">8</attr>
+              <attr name="val" encoding="bytes">8:5167940640420068</attr>
+              <attr name="alt">5167940640420068</attr>
+            </node>
+            <node>
+              <attr name="classname">item</attr>
+              <attr name="label">Application PAN Sequence Number</attr>
+              <attr name="id">5F34</attr>
+              <attr name="size">1</attr>
+              <attr name="val" encoding="bytes">8:00</attr>
+            </node>
+            <node>
+              <attr name="classname">item</attr>
+              <attr name="label">Application Usage Control</attr>
+              <attr name="id">9F07</attr>
+              <attr name="size">2</attr>
+              <attr name="val" encoding="bytes">8:FF00</attr>
+              <node>
+                <attr name="classname">item</attr>
+                <attr name="label">Application Usage</attr>
+                <attr name="id">1.8</attr>
+                <attr name="val">Valid for domestic cash transactions</attr>
+              </node>
+              <node>
+                <attr name="classname">item</attr>
+                <attr name="label">Application Usage</attr>
+                <attr name="id">1.7</attr>
+                <attr name="val">Valid for international cash transactions</attr>
+              </node>
+              <node>
+                <attr name="classname">item</attr>
+                <attr name="label">Application Usage</attr>
+                <attr name="id">1.6</attr>
+                <attr name="val">Valid for domestic goods</attr>
+              </node>
+              <node>
+                <attr name="classname">item</attr>
+                <attr name="label">Application Usage</attr>
+                <attr name="id">1.5</attr>
+                <attr name="val">Valid for international goods</attr>
+              </node>
+              <node>
+                <attr name="classname">item</attr>
+                <attr name="label">Application Usage</attr>
+                <attr name="id">1.4</attr>
+                <attr name="val">Valid for domestic services</attr>
+              </node>
+              <node>
+                <attr name="classname">item</attr>
+                <attr name="label">Application Usage</attr>
+                <attr name="id">1.3</attr>
+                <attr name="val">Valid for international services</attr>
+              </node>
+              <node>
+                <attr name="classname">item</attr>
+                <attr name="label">Application Usage</attr>
+                <attr name="id">1.2</attr>
+                <attr name="val">Valid at ATMs</attr>
+              </node>
+              <node>
+                <attr name="classname">item</attr>
+                <attr name="label">Application Usage</attr>
+                <attr name="id">1.1</attr>
+                <attr name="val">Valid at terminals other than ATMs</attr>
+              </node>
+            </node>
+            <node>
+              <attr name="classname">item</attr>
+              <attr name="label">Card Risk Management Data Object List 1 (CDOL1)</attr>
+              <attr name="id">8C</attr>
+              <attr name="size">39</attr>
+              <attr name="val" encoding="bytes">8:9F02069F03069F1A0295055F2A029A039C019F37049F35019F45029F4C089F34039F21039F7C14</attr>
+              <attr name="alt">Amount, Authorized 9F02 [6]. Amount, Other 9F03 [6]. Terminal Country Code 9F1A [2]. Terminal Verification Results (TVR) 95 [5]. Currency code 5F2A [2]. Transaction Date 9A [3]. Transaction Type 9C [1]. Unpredictable number 9F37 [4]. Terminal Type 9F35 [1]. Data Authentication Code 9F45 [2]. Integrated Circuit Card (ICC) Dynamic Number 9F4C [8]. Cardholder Verification Method (CVM) Results 9F34 [3]. Transaction Time 9F21 [3]. TLV (Context-specific) 9F7C [20]. </attr>
+            </node>
+            <node>
+              <attr name="classname">item</attr>
+              <attr name="label">Card Risk Management Data Object List 2 (CDOL2)</attr>
+              <attr name="id">8D</attr>
+              <attr name="size">12</attr>
+              <attr name="val" encoding="bytes">8:910A8A0295059F37049F4C08</attr>
+              <attr name="alt">Issuer Authentication Data 91 [10]. Authorisation Response Code 8A [2]. Terminal Verification Results (TVR) 95 [5]. Unpredictable number 9F37 [4]. Integrated Circuit Card (ICC) Dynamic Number 9F4C [8]. </attr>
+            </node>
+            <node>
+              <attr name="classname">item</attr>
+              <attr name="label">Cardholder Verification Method (CVM) List</attr>
+              <attr name="id">8E</attr>
+              <attr name="size">18</attr>
+              <attr name="val" encoding="bytes">8:00000000000000004201410342031E031F03</attr>
+              <node>
+                <attr name="classname">item</attr>
+                <attr name="label">X</attr>
+                <attr name="size">4</attr>
+                <attr name="val" encoding="bytes">8:00000000</attr>
+              </node>
+              <node>
+                <attr name="classname">item</attr>
+                <attr name="label">Y</attr>
+                <attr name="size">4</attr>
+                <attr name="val" encoding="bytes">8:00000000</attr>
+              </node>
+              <node>
+                <attr name="classname">item</attr>
+                <attr name="label">CVM</attr>
+                <attr name="id">1</attr>
+                <attr name="size">2</attr>
+                <attr name="val" encoding="bytes">8:4201</attr>
+                <attr name="alt">Apply succeeding CV rule if this rule is unsuccessful: Enciphered PIN verified online - If unattended cash</attr>
+              </node>
+              <node>
+                <attr name="classname">item</attr>
+                <attr name="label">CVM</attr>
+                <attr name="id">2</attr>
+                <attr name="size">2</attr>
+                <attr name="val" encoding="bytes">8:4103</attr>
+                <attr name="alt">Apply succeeding CV rule if this rule is unsuccessful: Plaintext PIN verification performed by ICC - If terminal supports the CVM</attr>
+              </node>
+              <node>
+                <attr name="classname">item</attr>
+                <attr name="label">CVM</attr>
+                <attr name="id">3</attr>
+                <attr name="size">2</attr>
+                <attr name="val" encoding="bytes">8:4203</attr>
+                <attr name="alt">Apply succeeding CV rule if this rule is unsuccessful: Enciphered PIN verified online - If terminal supports the CVM</attr>
+              </node>
+              <node>
+                <attr name="classname">item</attr>
+                <attr name="label">CVM</attr>
+                <attr name="id">4</attr>
+                <attr name="size">2</attr>
+                <attr name="val" encoding="bytes">8:1E03</attr>
+                <attr name="alt">Fail cardholder verification if this CVM is unsuccessful: Signature (paper) - If terminal supports the CVM</attr>
+              </node>
+              <node>
+                <attr name="classname">item</attr>
+                <attr name="label">CVM</attr>
+                <attr name="id">5</attr>
+                <attr name="size">2</attr>
+                <attr name="val" encoding="bytes">8:1F03</attr>
+                <attr name="alt">Fail cardholder verification if this CVM is unsuccessful: No CVM Required - If terminal supports the CVM</attr>
+              </node>
+            </node>
+            <node>
+              <attr name="classname">item</attr>
+              <attr name="label">Issuer Action Code - Default</attr>
+              <attr name="id">9F0D</attr>
+              <attr name="size">5</attr>
+              <attr name="val" encoding="bytes">8:B050BC8800</attr>
+              <node>
+                <attr name="classname">item</attr>
+                <attr name="label">Condition</attr>
+                <attr name="id">1.8</attr>
+                <attr name="val">Offline data authentication was not performed</attr>
+              </node>
+              <node>
+                <attr name="classname">item</attr>
+                <attr name="label">Condition</attr>
+                <attr name="id">1.6</attr>
+                <attr name="val">ICC data missing</attr>
+              </node>
+              <node>
+                <attr name="classname">item</attr>
+                <attr name="label">Condition</attr>
+                <attr name="id">1.5</attr>
+                <attr name="val">Card appears on terminal exception file</attr>
+              </node>
+              <node>
+                <attr name="classname">item</attr>
+                <attr name="label">Condition</attr>
+                <attr name="id">2.7</attr>
+                <attr name="val">Expired application</attr>
+              </node>
+              <node>
+                <attr name="classname">item</attr>
+                <attr name="label">Condition</attr>
+                <attr name="id">2.5</attr>
+                <attr name="val">Requested service not allowed for card product</attr>
+              </node>
+              <node>
+                <attr name="classname">item</attr>
+                <attr name="label">Condition</attr>
+                <attr name="id">3.8</attr>
+                <attr name="val">Cardholder verification was not successful</attr>
+              </node>
+              <node>
+                <attr name="classname">item</attr>
+                <attr name="label">Condition</attr>
+                <attr name="id">3.6</attr>
+                <attr name="val">PIN Try Limit exceeded</attr>
+              </node>
+              <node>
+                <attr name="classname">item</attr>
+                <attr name="label">Condition</attr>
+                <attr name="id">3.5</attr>
+                <attr name="val">PIN entry required and PIN pad not present or not working</attr>
+              </node>
+              <node>
+                <attr name="classname">item</attr>
+                <attr name="label">Condition</attr>
+                <attr name="id">3.4</attr>
+                <attr name="val">PIN entry required, PIN pad present, but PIN was not entered</attr>
+              </node>
+              <node>
+                <attr name="classname">item</attr>
+                <attr name="label">Condition</attr>
+                <attr name="id">3.3</attr>
+                <attr name="val">Online PIN entered</attr>
+              </node>
+              <node>
+                <attr name="classname">item</attr>
+                <attr name="label">Condition</attr>
+                <attr name="id">4.8</attr>
+                <attr name="val">Transaction exceeds floor limit</attr>
+              </node>
+              <node>
+                <attr name="classname">item</attr>
+                <attr name="label">Condition</attr>
+                <attr name="id">4.4</attr>
+                <attr name="val">Merchant forced transaction online</attr>
+              </node>
+            </node>
+            <node>
+              <attr name="classname">item</attr>
+              <attr name="label">Issuer Action Code - Denial</attr>
+              <attr name="id">9F0E</attr>
+              <attr name="size">5</attr>
+              <attr name="val" encoding="bytes">8:0000000000</attr>
+            </node>
+            <node>
+              <attr name="classname">item</attr>
+              <attr name="label">Issuer Action Code - Online</attr>
+              <attr name="id">9F0F</attr>
+              <attr name="size">5</attr>
+              <attr name="val" encoding="bytes">8:B070BC9800</attr>
+              <node>
+                <attr name="classname">item</attr>
+                <attr name="label">Condition</attr>
+                <attr name="id">1.8</attr>
+                <attr name="val">Offline data authentication was not performed</attr>
+              </node>
+              <node>
+                <attr name="classname">item</attr>
+                <attr name="label">Condition</attr>
+                <attr name="id">1.6</attr>
+                <attr name="val">ICC data missing</attr>
+              </node>
+              <node>
+                <attr name="classname">item</attr>
+                <attr name="label">Condition</attr>
+                <attr name="id">1.5</attr>
+                <attr name="val">Card appears on terminal exception file</attr>
+              </node>
+              <node>
+                <attr name="classname">item</attr>
+                <attr name="label">Condition</attr>
+                <attr name="id">2.7</attr>
+                <attr name="val">Expired application</attr>
+              </node>
+              <node>
+                <attr name="classname">item</attr>
+                <attr name="label">Condition</attr>
+                <attr name="id">2.6</attr>
+                <attr name="val">Application not yet effective</attr>
+              </node>
+              <node>
+                <attr name="classname">item</attr>
+                <attr name="label">Condition</attr>
+                <attr name="id">2.5</attr>
+                <attr name="val">Requested service not allowed for card product</attr>
+              </node>
+              <node>
+                <attr name="classname">item</attr>
+                <attr name="label">Condition</attr>
+                <attr name="id">3.8</attr>
+                <attr name="val">Cardholder verification was not successful</attr>
+              </node>
+              <node>
+                <attr name="classname">item</attr>
+                <attr name="label">Condition</attr>
+                <attr name="id">3.6</attr>
+                <attr name="val">PIN Try Limit exceeded</attr>
+              </node>
+              <node>
+                <attr name="classname">item</attr>
+                <attr name="label">Condition</attr>
+                <attr name="id">3.5</attr>
+                <attr name="val">PIN entry required and PIN pad not present or not working</attr>
+              </node>
+              <node>
+                <attr name="classname">item</attr>
+                <attr name="label">Condition</attr>
+                <attr name="id">3.4</attr>
+                <attr name="val">PIN entry required, PIN pad present, but PIN was not entered</attr>
+              </node>
+              <node>
+                <attr name="classname">item</attr>
+                <attr name="label">Condition</attr>
+                <attr name="id">3.3</attr>
+                <attr name="val">Online PIN entered</attr>
+              </node>
+              <node>
+                <attr name="classname">item</attr>
+                <attr name="label">Condition</attr>
+                <attr name="id">4.8</attr>
+                <attr name="val">Transaction exceeds floor limit</attr>
+              </node>
+              <node>
+                <attr name="classname">item</attr>
+                <attr name="label">Condition</attr>
+                <attr name="id">4.5</attr>
+                <attr name="val">Transaction selected randomly for online processing</attr>
+              </node>
+              <node>
+                <attr name="classname">item</attr>
+                <attr name="label">Condition</attr>
+                <attr name="id">4.4</attr>
+                <attr name="val">Merchant forced transaction online</attr>
+              </node>
+            </node>
+            <node>
+              <attr name="classname">item</attr>
+              <attr name="label">Country Code</attr>
+              <attr name="id">5F28</attr>
+              <attr name="size">2</attr>
+              <attr name="val" encoding="bytes">8:0826</attr>
+              <attr name="alt">United Kingdom of Great Britain &amp; N. Ireland</attr>
+            </node>
+          </node>
+        </node>
+        <node>
+          <attr name="classname">record</attr>
+          <attr name="label">record</attr>
+          <attr name="id">2</attr>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">Application Data File (ADF)</attr>
+            <attr name="id">70</attr>
+            <attr name="size">49</attr>
+            <node>
+              <attr name="classname">item</attr>
+              <attr name="label">Application Version Number</attr>
+              <attr name="id">9F08</attr>
+              <attr name="size">2</attr>
+              <attr name="val" encoding="bytes">8:0002</attr>
+            </node>
+            <node>
+              <attr name="classname">item</attr>
+              <attr name="label">Cardholder Name</attr>
+              <attr name="id">5F20</attr>
+              <attr name="size">15</attr>
+              <attr name="val" encoding="bytes">8:4F474E59414E2F4348414B41524F56</attr>
+              <attr name="alt">OGNYAN/CHAKAROV</attr>
+            </node>
+            <node>
+              <attr name="classname">item</attr>
+              <attr name="label">Track 2 Equivalent Data</attr>
+              <attr name="id">57</attr>
+              <attr name="size">19</attr>
+              <attr name="val" encoding="bytes">8:5167940640420068D29102210207846561569F</attr>
+            </node>
+            <node>
+              <attr name="classname">item</attr>
+              <attr name="label">Service Code</attr>
+              <attr name="id">5F30</attr>
+              <attr name="size">2</attr>
+              <attr name="val" encoding="bytes">8:0221</attr>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node>
+        <attr name="classname">file</attr>
+        <attr name="label">log file</attr>
+        <attr name="id">11</attr>
+        <node>
+          <attr name="classname">block</attr>
+          <attr name="label">log format</attr>
+          <attr name="val" encoding="bytes">8:9F27019F02065F2A029A039F36029F5206DF3E019F21039F7C14</attr>
+          <attr name="alt">9F27[1] 9F02[6] 5F2A[2] 9A[3] 9F36[2] 9F52[6] DF3E[1] 9F21[3] 9F7C[20] </attr>
+        </node>
+        <node>
+          <attr name="classname">record</attr>
+          <attr name="label">record</attr>
+          <attr name="id">1</attr>
+          <attr name="size">44</attr>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">Cryptogram Information Data</attr>
+            <attr name="size">1</attr>
+            <attr name="val" encoding="bytes">8:80</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">Amount, Authorized</attr>
+            <attr name="size">6</attr>
+            <attr name="val" encoding="bytes">8:000000001200</attr>
+            <attr name="alt">12.00</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">Currency code</attr>
+            <attr name="size">2</attr>
+            <attr name="val" encoding="bytes">8:0124</attr>
+            <attr name="alt">Canadian Dollar</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">Transaction Date</attr>
+            <attr name="size">3</attr>
+            <attr name="val" encoding="bytes">8:241130</attr>
+            <attr name="alt">11/30/2024</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">Application Transaction Counter (ATC)</attr>
+            <attr name="size">2</attr>
+            <attr name="val" encoding="bytes">8:003F</attr>
+            <attr name="alt">63</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">Card Verification Results (CVR)</attr>
+            <attr name="size">6</attr>
+            <attr name="val" encoding="bytes">8:A04303240000</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">tag DF3E</attr>
+            <attr name="size">1</attr>
+            <attr name="val" encoding="bytes">8:01</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">Transaction Time</attr>
+            <attr name="size">3</attr>
+            <attr name="val" encoding="bytes">8:000000</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">tag 9F7C</attr>
+            <attr name="size">20</attr>
+            <attr name="val" encoding="bytes">8:0000000000000000000000000000000000000000</attr>
+          </node>
+        </node>
+        <node>
+          <attr name="classname">record</attr>
+          <attr name="label">record</attr>
+          <attr name="id">2</attr>
+          <attr name="size">44</attr>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">Cryptogram Information Data</attr>
+            <attr name="size">1</attr>
+            <attr name="val" encoding="bytes">8:40</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">Amount, Authorized</attr>
+            <attr name="size">6</attr>
+            <attr name="val" encoding="bytes">8:000000000000</attr>
+            <attr name="alt">0.00</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">Currency code</attr>
+            <attr name="size">2</attr>
+            <attr name="val" encoding="bytes">8:0975</attr>
+            <attr name="alt">Bulgarian Lev</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">Transaction Date</attr>
+            <attr name="size">3</attr>
+            <attr name="val" encoding="bytes">8:241126</attr>
+            <attr name="alt">11/26/2024</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">Application Transaction Counter (ATC)</attr>
+            <attr name="size">2</attr>
+            <attr name="val" encoding="bytes">8:003D</attr>
+            <attr name="alt">61</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">Card Verification Results (CVR)</attr>
+            <attr name="size">6</attr>
+            <attr name="val" encoding="bytes">8:601203240000</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">tag DF3E</attr>
+            <attr name="size">1</attr>
+            <attr name="val" encoding="bytes">8:00</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">Transaction Time</attr>
+            <attr name="size">3</attr>
+            <attr name="val" encoding="bytes">8:133624</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">tag 9F7C</attr>
+            <attr name="size">20</attr>
+            <attr name="val" encoding="bytes">8:0000000000000000000000000000000000000000</attr>
+          </node>
+        </node>
+        <node>
+          <attr name="classname">record</attr>
+          <attr name="label">record</attr>
+          <attr name="id">3</attr>
+          <attr name="size">44</attr>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">Cryptogram Information Data</attr>
+            <attr name="size">1</attr>
+            <attr name="val" encoding="bytes">8:80</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">Amount, Authorized</attr>
+            <attr name="size">6</attr>
+            <attr name="val" encoding="bytes">8:000000001000</attr>
+            <attr name="alt">10.00</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">Currency code</attr>
+            <attr name="size">2</attr>
+            <attr name="val" encoding="bytes">8:0975</attr>
+            <attr name="alt">Bulgarian Lev</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">Transaction Date</attr>
+            <attr name="size">3</attr>
+            <attr name="val" encoding="bytes">8:241113</attr>
+            <attr name="alt">11/13/2024</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">Application Transaction Counter (ATC)</attr>
+            <attr name="size">2</attr>
+            <attr name="val" encoding="bytes">8:0038</attr>
+            <attr name="alt">56</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">Card Verification Results (CVR)</attr>
+            <attr name="size">6</attr>
+            <attr name="val" encoding="bytes">8:A04303240000</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">tag DF3E</attr>
+            <attr name="size">1</attr>
+            <attr name="val" encoding="bytes">8:01</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">Transaction Time</attr>
+            <attr name="size">3</attr>
+            <attr name="val" encoding="bytes">8:191534</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">tag 9F7C</attr>
+            <attr name="size">20</attr>
+            <attr name="val" encoding="bytes">8:0000000000000000000000000000000000000000</attr>
+          </node>
+        </node>
+        <node>
+          <attr name="classname">record</attr>
+          <attr name="label">record</attr>
+          <attr name="id">4</attr>
+          <attr name="size">44</attr>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">Cryptogram Information Data</attr>
+            <attr name="size">1</attr>
+            <attr name="val" encoding="bytes">8:80</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">Amount, Authorized</attr>
+            <attr name="size">6</attr>
+            <attr name="val" encoding="bytes">8:000000001000</attr>
+            <attr name="alt">10.00</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">Currency code</attr>
+            <attr name="size">2</attr>
+            <attr name="val" encoding="bytes">8:0975</attr>
+            <attr name="alt">Bulgarian Lev</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">Transaction Date</attr>
+            <attr name="size">3</attr>
+            <attr name="val" encoding="bytes">8:241113</attr>
+            <attr name="alt">11/13/2024</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">Application Transaction Counter (ATC)</attr>
+            <attr name="size">2</attr>
+            <attr name="val" encoding="bytes">8:0037</attr>
+            <attr name="alt">55</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">Card Verification Results (CVR)</attr>
+            <attr name="size">6</attr>
+            <attr name="val" encoding="bytes">8:A04303240000</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">tag DF3E</attr>
+            <attr name="size">1</attr>
+            <attr name="val" encoding="bytes">8:01</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">Transaction Time</attr>
+            <attr name="size">3</attr>
+            <attr name="val" encoding="bytes">8:191534</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">tag 9F7C</attr>
+            <attr name="size">20</attr>
+            <attr name="val" encoding="bytes">8:0000000000000000000000000000000000000000</attr>
+          </node>
+        </node>
+        <node>
+          <attr name="classname">record</attr>
+          <attr name="label">record</attr>
+          <attr name="id">5</attr>
+          <attr name="size">44</attr>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">Cryptogram Information Data</attr>
+            <attr name="size">1</attr>
+            <attr name="val" encoding="bytes">8:40</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">Amount, Authorized</attr>
+            <attr name="size">6</attr>
+            <attr name="val" encoding="bytes">8:000000030000</attr>
+            <attr name="alt">300.00</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">Currency code</attr>
+            <attr name="size">2</attr>
+            <attr name="val" encoding="bytes">8:0975</attr>
+            <attr name="alt">Bulgarian Lev</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">Transaction Date</attr>
+            <attr name="size">3</attr>
+            <attr name="val" encoding="bytes">8:241113</attr>
+            <attr name="alt">11/13/2024</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">Application Transaction Counter (ATC)</attr>
+            <attr name="size">2</attr>
+            <attr name="val" encoding="bytes">8:0036</attr>
+            <attr name="alt">54</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">Card Verification Results (CVR)</attr>
+            <attr name="size">6</attr>
+            <attr name="val" encoding="bytes">8:601203240000</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">tag DF3E</attr>
+            <attr name="size">1</attr>
+            <attr name="val" encoding="bytes">8:00</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">Transaction Time</attr>
+            <attr name="size">3</attr>
+            <attr name="val" encoding="bytes">8:191013</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">tag 9F7C</attr>
+            <attr name="size">20</attr>
+            <attr name="val" encoding="bytes">8:0000000000000000000000000000000000000000</attr>
+          </node>
+        </node>
+        <node>
+          <attr name="classname">record</attr>
+          <attr name="label">record</attr>
+          <attr name="id">6</attr>
+          <attr name="size">44</attr>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">Cryptogram Information Data</attr>
+            <attr name="size">1</attr>
+            <attr name="val" encoding="bytes">8:40</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">Amount, Authorized</attr>
+            <attr name="size">6</attr>
+            <attr name="val" encoding="bytes">8:000000040000</attr>
+            <attr name="alt">400.00</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">Currency code</attr>
+            <attr name="size">2</attr>
+            <attr name="val" encoding="bytes">8:0975</attr>
+            <attr name="alt">Bulgarian Lev</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">Transaction Date</attr>
+            <attr name="size">3</attr>
+            <attr name="val" encoding="bytes">8:241113</attr>
+            <attr name="alt">11/13/2024</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">Application Transaction Counter (ATC)</attr>
+            <attr name="size">2</attr>
+            <attr name="val" encoding="bytes">8:0035</attr>
+            <attr name="alt">53</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">Card Verification Results (CVR)</attr>
+            <attr name="size">6</attr>
+            <attr name="val" encoding="bytes">8:601203240000</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">tag DF3E</attr>
+            <attr name="size">1</attr>
+            <attr name="val" encoding="bytes">8:00</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">Transaction Time</attr>
+            <attr name="size">3</attr>
+            <attr name="val" encoding="bytes">8:190926</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">tag 9F7C</attr>
+            <attr name="size">20</attr>
+            <attr name="val" encoding="bytes">8:0000000000000000000000000000000000000000</attr>
+          </node>
+        </node>
+        <node>
+          <attr name="classname">record</attr>
+          <attr name="label">record</attr>
+          <attr name="id">7</attr>
+          <attr name="size">44</attr>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">Cryptogram Information Data</attr>
+            <attr name="size">1</attr>
+            <attr name="val" encoding="bytes">8:40</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">Amount, Authorized</attr>
+            <attr name="size">6</attr>
+            <attr name="val" encoding="bytes">8:000000020000</attr>
+            <attr name="alt">200.00</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">Currency code</attr>
+            <attr name="size">2</attr>
+            <attr name="val" encoding="bytes">8:0975</attr>
+            <attr name="alt">Bulgarian Lev</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">Transaction Date</attr>
+            <attr name="size">3</attr>
+            <attr name="val" encoding="bytes">8:241103</attr>
+            <attr name="alt">11/3/2024</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">Application Transaction Counter (ATC)</attr>
+            <attr name="size">2</attr>
+            <attr name="val" encoding="bytes">8:0028</attr>
+            <attr name="alt">40</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">Card Verification Results (CVR)</attr>
+            <attr name="size">6</attr>
+            <attr name="val" encoding="bytes">8:601203240000</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">tag DF3E</attr>
+            <attr name="size">1</attr>
+            <attr name="val" encoding="bytes">8:00</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">Transaction Time</attr>
+            <attr name="size">3</attr>
+            <attr name="val" encoding="bytes">8:182312</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">tag 9F7C</attr>
+            <attr name="size">20</attr>
+            <attr name="val" encoding="bytes">8:0000000000000000000000000000000000000000</attr>
+          </node>
+        </node>
+        <node>
+          <attr name="classname">record</attr>
+          <attr name="label">record</attr>
+          <attr name="id">8</attr>
+          <attr name="size">44</attr>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">Cryptogram Information Data</attr>
+            <attr name="size">1</attr>
+            <attr name="val" encoding="bytes">8:80</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">Amount, Authorized</attr>
+            <attr name="size">6</attr>
+            <attr name="val" encoding="bytes">8:000000001200</attr>
+            <attr name="alt">12.00</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">Currency code</attr>
+            <attr name="size">2</attr>
+            <attr name="val" encoding="bytes">8:0124</attr>
+            <attr name="alt">Canadian Dollar</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">Transaction Date</attr>
+            <attr name="size">3</attr>
+            <attr name="val" encoding="bytes">8:241102</attr>
+            <attr name="alt">11/2/2024</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">Application Transaction Counter (ATC)</attr>
+            <attr name="size">2</attr>
+            <attr name="val" encoding="bytes">8:0027</attr>
+            <attr name="alt">39</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">Card Verification Results (CVR)</attr>
+            <attr name="size">6</attr>
+            <attr name="val" encoding="bytes">8:A04303240000</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">tag DF3E</attr>
+            <attr name="size">1</attr>
+            <attr name="val" encoding="bytes">8:01</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">Transaction Time</attr>
+            <attr name="size">3</attr>
+            <attr name="val" encoding="bytes">8:000000</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">tag 9F7C</attr>
+            <attr name="size">20</attr>
+            <attr name="val" encoding="bytes">8:0000000000000000000000000000000000000000</attr>
+          </node>
+        </node>
+        <node>
+          <attr name="classname">record</attr>
+          <attr name="label">record</attr>
+          <attr name="id">9</attr>
+          <attr name="size">44</attr>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">Cryptogram Information Data</attr>
+            <attr name="size">1</attr>
+            <attr name="val" encoding="bytes">8:40</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">Amount, Authorized</attr>
+            <attr name="size">6</attr>
+            <attr name="val" encoding="bytes">8:000000015000</attr>
+            <attr name="alt">150.00</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">Currency code</attr>
+            <attr name="size">2</attr>
+            <attr name="val" encoding="bytes">8:0975</attr>
+            <attr name="alt">Bulgarian Lev</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">Transaction Date</attr>
+            <attr name="size">3</attr>
+            <attr name="val" encoding="bytes">8:241030</attr>
+            <attr name="alt">10/30/2024</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">Application Transaction Counter (ATC)</attr>
+            <attr name="size">2</attr>
+            <attr name="val" encoding="bytes">8:001F</attr>
+            <attr name="alt">31</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">Card Verification Results (CVR)</attr>
+            <attr name="size">6</attr>
+            <attr name="val" encoding="bytes">8:601203240000</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">tag DF3E</attr>
+            <attr name="size">1</attr>
+            <attr name="val" encoding="bytes">8:00</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">Transaction Time</attr>
+            <attr name="size">3</attr>
+            <attr name="val" encoding="bytes">8:131550</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">tag 9F7C</attr>
+            <attr name="size">20</attr>
+            <attr name="val" encoding="bytes">8:0000000000000000000000000000000000000000</attr>
+          </node>
+        </node>
+        <node>
+          <attr name="classname">record</attr>
+          <attr name="label">record</attr>
+          <attr name="id">10</attr>
+          <attr name="size">44</attr>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">Cryptogram Information Data</attr>
+            <attr name="size">1</attr>
+            <attr name="val" encoding="bytes">8:40</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">Amount, Authorized</attr>
+            <attr name="size">6</attr>
+            <attr name="val" encoding="bytes">8:000000030000</attr>
+            <attr name="alt">300.00</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">Currency code</attr>
+            <attr name="size">2</attr>
+            <attr name="val" encoding="bytes">8:0975</attr>
+            <attr name="alt">Bulgarian Lev</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">Transaction Date</attr>
+            <attr name="size">3</attr>
+            <attr name="val" encoding="bytes">8:241028</attr>
+            <attr name="alt">10/28/2024</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">Application Transaction Counter (ATC)</attr>
+            <attr name="size">2</attr>
+            <attr name="val" encoding="bytes">8:001E</attr>
+            <attr name="alt">30</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">Card Verification Results (CVR)</attr>
+            <attr name="size">6</attr>
+            <attr name="val" encoding="bytes">8:601203240000</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">tag DF3E</attr>
+            <attr name="size">1</attr>
+            <attr name="val" encoding="bytes">8:00</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">Transaction Time</attr>
+            <attr name="size">3</attr>
+            <attr name="val" encoding="bytes">8:152523</attr>
+          </node>
+          <node>
+            <attr name="classname">item</attr>
+            <attr name="label">tag 9F7C</attr>
+            <attr name="size">20</attr>
+            <attr name="val" encoding="bytes">8:0000000000000000000000000000000000000000</attr>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node>
+      <attr name="classname">block</attr>
+      <attr name="label">cpcl data</attr>
+      <attr name="id">9F7F</attr>
+      <attr name="size">42</attr>
+      <attr name="val" encoding="bytes">8:4790D3218241907401023007275095205150481030071180300700000000000000000000000000000000</attr>
+      <node>
+        <attr name="classname">item</attr>
+        <attr name="label">IC Fabricator</attr>
+        <attr name="id">0</attr>
+        <attr name="val" encoding="bytes">8:4790</attr>
+      </node>
+      <node>
+        <attr name="classname">item</attr>
+        <attr name="label">IC Type</attr>
+        <attr name="id">2</attr>
+        <attr name="val" encoding="bytes">8:D321</attr>
+      </node>
+      <node>
+        <attr name="classname">item</attr>
+        <attr name="label">Operating System Provider Identifier</attr>
+        <attr name="id">4</attr>
+        <attr name="val" encoding="bytes">8:8241</attr>
+      </node>
+      <node>
+        <attr name="classname">item</attr>
+        <attr name="label">Operating System Release Date</attr>
+        <attr name="id">6</attr>
+        <attr name="val" encoding="bytes">8:9074</attr>
+        <attr name="alt">???9-03-15</attr>
+      </node>
+      <node>
+        <attr name="classname">item</attr>
+        <attr name="label">Operating System Release Level</attr>
+        <attr name="id">8</attr>
+        <attr name="val" encoding="bytes">8:0102</attr>
+      </node>
+      <node>
+        <attr name="classname">item</attr>
+        <attr name="label">IC Fabrication Date</attr>
+        <attr name="id">10</attr>
+        <attr name="val" encoding="bytes">8:3007</attr>
+        <attr name="alt">???3-01-07</attr>
+      </node>
+      <node>
+        <attr name="classname">item</attr>
+        <attr name="label">IC Serial Number</attr>
+        <attr name="id">12</attr>
+        <attr name="val" encoding="bytes">8:27509520</attr>
+      </node>
+      <node>
+        <attr name="classname">item</attr>
+        <attr name="label">IC Batch Identifier</attr>
+        <attr name="id">16</attr>
+        <attr name="val" encoding="bytes">8:5150</attr>
+      </node>
+      <node>
+        <attr name="classname">item</attr>
+        <attr name="label">IC ModuleFabricator</attr>
+        <attr name="id">18</attr>
+        <attr name="val" encoding="bytes">8:4810</attr>
+      </node>
+      <node>
+        <attr name="classname">item</attr>
+        <attr name="label">IC ModulePackaging Date</attr>
+        <attr name="id">20</attr>
+        <attr name="val" encoding="bytes">8:3007</attr>
+        <attr name="alt">???3-01-07</attr>
+      </node>
+      <node>
+        <attr name="classname">item</attr>
+        <attr name="label">ICC Manufacturer</attr>
+        <attr name="id">22</attr>
+        <attr name="val" encoding="bytes">8:1180</attr>
+      </node>
+      <node>
+        <attr name="classname">item</attr>
+        <attr name="label">IC Embedding Date</attr>
+        <attr name="id">24</attr>
+        <attr name="val" encoding="bytes">8:3007</attr>
+        <attr name="alt">???3-01-07</attr>
+      </node>
+      <node>
+        <attr name="classname">item</attr>
+        <attr name="label">Prepersonalizer Identifier</attr>
+        <attr name="id">26</attr>
+        <attr name="val" encoding="bytes">8:0000</attr>
+      </node>
+      <node>
+        <attr name="classname">item</attr>
+        <attr name="label">Prepersonalization Date</attr>
+        <attr name="id">28</attr>
+        <attr name="val" encoding="bytes">8:0000</attr>
+      </node>
+      <node>
+        <attr name="classname">item</attr>
+        <attr name="label">Prepersonalization Equipment</attr>
+        <attr name="id">30</attr>
+        <attr name="val" encoding="bytes">8:00000000</attr>
+      </node>
+      <node>
+        <attr name="classname">item</attr>
+        <attr name="label">Personalizer Identifier</attr>
+        <attr name="id">34</attr>
+        <attr name="val" encoding="bytes">8:0000</attr>
+      </node>
+      <node>
+        <attr name="classname">item</attr>
+        <attr name="label">Personalization Date</attr>
+        <attr name="id">36</attr>
+        <attr name="val" encoding="bytes">8:0000</attr>
+      </node>
+      <node>
+        <attr name="classname">item</attr>
+        <attr name="label">Personalization Equipment</attr>
+        <attr name="id">38</attr>
+        <attr name="val" encoding="bytes">8:00000000</attr>
+      </node>
+    </node>
+  </node>
+</cardpeek>

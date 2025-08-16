@@ -1,0 +1,7 @@
+syntax = "proto3";
+
+package plugins;
+
+message NFCData {
+  bytes data = 1;
+}

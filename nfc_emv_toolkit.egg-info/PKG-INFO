@@ -1,0 +1,6 @@
+Metadata-Version: 2.4
+Name: nfc-emv-toolkit
+Version: 0.1
+Requires-Dist: protobuf
+Requires-Dist: pyyaml
+Dynamic: requires-dist
